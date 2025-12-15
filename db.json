@@ -1,0 +1,316 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Zapatillas Running Pro",
+      "price": 120000,
+      "category": "zapatillas",
+      "description": "Zapatillas de running de alto rendimiento con tecnología de amortiguación.",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 2,
+      "name": "Guayos Nike",
+      "price": 190000,
+      "category": "zapatillas",
+      "description": "Guayos para terreno natural con suela reforzada.",
+      "image": "https://images.unsplash.com/photo-1556821552-f1d8c0e2d4fd?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 3,
+      "name": "Zapatillas Futsal",
+      "price": 95000,
+      "category": "zapatillas",
+      "description": "Zapatillas especiales para cancha de futsal.",
+      "image": "https://images.unsplash.com/photo-1560769132-e606c1e97e42?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 4,
+      "name": "Camiseta Deportiva",
+      "price": 45000,
+      "category": "ropa",
+      "description": "Camiseta de tejido transpirable ideal para entrenamientos.",
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 5,
+      "name": "Pantalón Deportivo",
+      "price": 65000,
+      "category": "ropa",
+      "description": "Pantalón cómodo con bolsillos y ajuste ergonómico.",
+      "image": "https://images.unsplash.com/photo-1506253886145-f3fdd30e1f1c?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 6,
+      "name": "Chaqueta Impermeable",
+      "price": 180000,
+      "category": "ropa",
+      "description": "Chaqueta resistente al agua y viento para entrenamientos en exterior.",
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16ebc5?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 7,
+      "name": "Mochila Deportiva",
+      "price": 75000,
+      "category": "accesorios",
+      "description": "Mochila de 30L con compartimentos especializados.",
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 8,
+      "name": "Botella Térmica",
+      "price": 35000,
+      "category": "accesorios",
+      "description": "Botella para mantener bebidas frías o calientes hasta 24 horas.",
+      "image": "https://images.unsplash.com/photo-1585336261022-80ef832d0e87?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 9,
+      "name": "Calcetines Premium",
+      "price": 25000,
+      "category": "accesorios",
+      "description": "Pack de 3 pares de calcetines deportivos de alta calidad.",
+      "image": "https://images.unsplash.com/photo-1586350977529-19106f798fa0?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 10,
+      "name": "Proteína Whey Gold",
+      "price": 85000,
+      "category": "proteinas",
+      "description": "Proteína de suero de leche 100% pura, 2kg.",
+      "image": "https://images.unsplash.com/photo-1599599810694-b5ac4dd33c86?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 11,
+      "name": "Creatina Monohidrato",
+      "price": 45000,
+      "category": "proteinas",
+      "description": "Creatina de la más alta calidad, 300g.",
+      "image": "https://images.unsplash.com/photo-1589467503808-e91003b74666?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 12,
+      "name": "BCAA Energy",
+      "price": 55000,
+      "category": "proteinas",
+      "description": "Aminoácidos de cadena ramificada con sabor natural.",
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 13,
+      "name": "Balón Profesional",
+      "price": 120000,
+      "category": "accesorios",
+      "description": "Balón de fútbol profesional con certificación FIFA.",
+      "image": "https://images.unsplash.com/photo-1579952363873-27f3bade9e55?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 14,
+      "name": "Casco de Seguridad",
+      "price": 95000,
+      "category": "accesorios",
+      "description": "Casco de ciclismo con sistema de ventilación avanzado.",
+      "image": "https://images.unsplash.com/photo-1555949519-2e4e10b9d3ba?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 15,
+      "name": "Guantes Deportivos",
+      "price": 35000,
+      "category": "accesorios",
+      "description": "Guantes de entrenamiento con muñequera de soporte.",
+      "image": "https://images.unsplash.com/photo-1625948515291-69613efd103f?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 16,
+      "name": "Cinturón de Levantamiento",
+      "price": 65000,
+      "category": "accesorios",
+      "description": "Cinturón de cuero para máximo soporte en levantamiento.",
+      "image": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 17,
+      "name": "Proteína Vegana",
+      "price": 75000,
+      "category": "proteinas",
+      "description": "Proteína vegetal de alto valor biológico, 1.5kg.",
+      "image": "https://images.unsplash.com/photo-1602145430335-d2a2e0b6a2a2?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 18,
+      "name": "Pre-Entreno",
+      "price": 65000,
+      "category": "proteinas",
+      "description": "Suplemento pre-entrenamiento para máximo rendimiento.",
+      "image": "https://images.unsplash.com/photo-1533615202713-30784cb1f65d?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 19,
+      "name": "Shorts Deportivos",
+      "price": 55000,
+      "category": "ropa",
+      "description": "Shorts cómodos y transpirables para entrenamiento intenso.",
+      "image": "https://images.unsplash.com/photo-1584622614875-2953067881c7?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 20,
+      "name": "Suéter Deportivo",
+      "price": 85000,
+      "category": "ropa",
+      "description": "Suéter absorbente para entrenamientos en clima frío.",
+      "image": "https://images.unsplash.com/photo-1556821552-f1d8c0e2d4fd?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 21,
+      "name": "Zapatillas Casual",
+      "price": 150000,
+      "category": "zapatillas",
+      "description": "Zapatillas deportivas casual para uso diario.",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 22,
+      "name": "Zapatillas Basketball",
+      "price": 210000,
+      "category": "zapatillas",
+      "description": "Zapatillas de basketball de alto rendimiento.",
+      "image": "https://images.unsplash.com/photo-1542521221197-c45eba16997b?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 23,
+      "name": "Banda Elástica",
+      "price": 15000,
+      "category": "accesorios",
+      "description": "Banda de resistencia para entrenamiento funcional.",
+      "image": "https://images.unsplash.com/photo-1599589810543-aa2d45d81c5f?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 24,
+      "name": "Cuerda de Saltar",
+      "price": 25000,
+      "category": "accesorios",
+      "description": "Cuerda para saltar profesional ajustable.",
+      "image": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 25,
+      "name": "Mat Yoga",
+      "price": 45000,
+      "category": "accesorios",
+      "description": "Tapete de yoga antideslizante de 5mm.",
+      "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 26,
+      "name": "Pesas Ajustables",
+      "price": 280000,
+      "category": "accesorios",
+      "description": "Set de pesas ajustables de 2.5kg a 12kg.",
+      "image": "https://images.unsplash.com/photo-1517836357463-d25ddfcbf042?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 27,
+      "name": "Mancuernas Cromadas",
+      "price": 180000,
+      "category": "accesorios",
+      "description": "Par de mancuernas cromadas de 10kg.",
+      "image": "https://images.unsplash.com/photo-1598187847212-7904cdc7505e?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 28,
+      "name": "Proteína Barra",
+      "price": 35000,
+      "category": "proteinas",
+      "description": "Pack de 5 barras de proteína sabor chocolate.",
+      "image": "https://images.unsplash.com/photo-1578849134366-8ff0d9c67ee4?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 29,
+      "name": "Multivitamínico",
+      "price": 55000,
+      "category": "proteinas",
+      "description": "Multivitamínico completo con minerales.",
+      "image": "https://images.unsplash.com/photo-1631217315928-4c8d8c5c5d5f?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 30,
+      "name": "Omega 3",
+      "price": 45000,
+      "category": "proteinas",
+      "description": "Omega 3 de alta concentración, 120 cápsulas.",
+      "image": "https://images.unsplash.com/photo-1590080876999-aae1b13ecb31?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 31,
+      "name": "Reloj Deportivo",
+      "price": 250000,
+      "category": "accesorios",
+      "description": "Reloj inteligente con monitor de frecuencia cardíaca.",
+      "image": "https://images.unsplash.com/photo-1575311373937-040b3f6be5b9?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 32,
+      "name": "Auriculares Deportivos",
+      "price": 120000,
+      "category": "accesorios",
+      "description": "Auriculares inalámbricos resistentes al agua.",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 33,
+      "name": "Gafas Deportivas",
+      "price": 85000,
+      "category": "accesorios",
+      "description": "Gafas polarizadas para protección UV.",
+      "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 34,
+      "name": "Botines Profesionales",
+      "price": 220000,
+      "category": "zapatillas",
+      "description": "Botines de cuero para fútbol profesional.",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop"
+    },
+    {
+      "id": 35,
+      "name": "Zapatillas Trail",
+      "price": 185000,
+      "category": "zapatillas",
+      "description": "Zapatillas para trail running con tracción máxima.",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@example.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "email": "user@example.com",
+      "password": "user123",
+      "role": "user"
+    }
+  ],
+  "orders": [
+    {
+      "id": "37e4",
+      "userId": "1",
+      "items": [
+        {
+          "id": 2,
+          "name": "Guayos Nike",
+          "price": 190000,
+          "category": "zapatillas",
+          "description": "Guayos para terreno natural con suela reforzada.",
+          "image": "https://images.unsplash.com/photo-1556821552-f1d8c0e2d4fd?w=500&h=500&fit=crop"
+        }
+      ],
+      "total": 190000,
+      "date": "2025-12-04T18:51:41.271Z"
+    }
+  ]
+}
